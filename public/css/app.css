@@ -1,0 +1,9 @@
+body {
+    background-color: #f5f5f5;
+}
+
+.member-photo-index {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+}
